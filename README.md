@@ -42,7 +42,7 @@ Classic Windows 7 system sound theme converted to Ogg Vorbis (`.oga`) and mapped
 
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/dhillsr1/kde-windows-7-sound-theme.git](https://github.com/dhillsr1/kde-windows-7-sound-theme.git)
+   git clone https://github.com/dhillsr1/kde-windows-7-sound-theme.git
    ```
 2. Copy the theme files into your local user sounds directory:
    ```bash
