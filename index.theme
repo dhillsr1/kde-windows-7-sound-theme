@@ -1,0 +1,8 @@
+[Sound Theme]
+Name=Windows 7
+Comment=Classic Windows 7 sound theme for KDE Plasma
+Inherits=ocean
+Directories=stereo
+
+[stereo]
+OutputProfile=stereo
